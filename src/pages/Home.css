@@ -1,0 +1,59 @@
+.home-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.sorters {
+  background-color: var(--white);
+  padding: 1rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  border: 1px solid var(--fairway-green);
+}
+
+.sorters button {
+  background-color: var(--golf-green);
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  margin: 0 0.5rem;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.9rem;
+}
+
+.sorters button:hover {
+  background-color: var(--fairway-green);
+  transform: translateY(-2px);
+}
+
+.sorters button:active {
+  transform: translateY(0);
+}
+
+.posts {
+  background-color: var(--white);
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border: 1px solid #e0e0e0;
+}
+
+.home-page h1 {
+  color: var(--golf-green);
+  text-align: center;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.home-page h1::after {
+  content: "";
+  display: block;
+  width: 100px;
+  height: 4px;
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}

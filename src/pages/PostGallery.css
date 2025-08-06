@@ -1,0 +1,10 @@
+.post-gallery {
+  gap: 2em;
+}
+
+@media (max-width: 768px) {
+  .card {
+    width: auto;
+    margin: 1em;
+  }
+}

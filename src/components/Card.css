@@ -1,0 +1,76 @@
+.card {
+  width: 100%;
+  max-width: 800px;
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin: 1rem auto;
+  padding: 1.5rem;
+  border-left: 6px solid var(--golf-green);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  text-align: left;
+  overflow: hidden;
+}
+
+.card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  padding: 1.5rem;
+  margin: -1.5rem;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--golf-green), var(--fairway-green));
+}
+
+.card h1 {
+  text-align: left;
+  margin: 0 0 0.5em 0;
+  font-size: 1.5em;
+  color: var(--golf-green);
+  padding-right: 2em;
+}
+
+.card h4 {
+  text-align: left;
+  margin: 0 0 0.5em 0;
+  color: var(--flag-red);
+}
+
+.card p {
+  text-align: left;
+  margin: 0;
+  color: #666;
+  font-size: 0.9em;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 24px;
+  height: 24px;
+  background-color: var(--flag-red);
+  border-radius: 50% 50% 0 50%;
+  transform: rotate(45deg);
+  box-shadow: 0 0 0 2px white;
+}
+
+.card::after {
+  z-index: 2;
+  pointer-events: none;
+}
